@@ -1,0 +1,8 @@
+[PHISHING 1]
+URGENT: Your bank account has been suspended! Verify your account immediately at http://bit.ly/3xFakeLink
+
+[PHISHING 2]
+Congratulations! You are a winner of free money. Click here to confirm immediately: http://192.168.1.10/claim
+
+[SAFE]
+Hi team, tomorrow's session starts at 1:00 PM. Please keep your notes ready.
