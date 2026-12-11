@@ -5,7 +5,7 @@ A lightweight Python email spam and phishing analyzer that flags suspicious mess
 ## Roadmap
 - [x] Rule-based phishing keyword scanner (`scanner.py`)
 - [ ] ML spam classifier (TF-IDF + Naive Bayes)
-- [ ] Suspicious URL & urgency-pattern explainer
+- [x] Suspicious URL & urgency-pattern explainer
 - [ ] Streamlit web app demo
 
 ## Usage
